@@ -1,6 +1,6 @@
 ---
 name: motion-graphic-director
-description: Creative direction and design intelligence for generating high-quality motion graphic videos with Remotion. Use this skill when an agent needs to: (1) convert a script/SRT into a visual design document, (2) ideate motion graphics and scene-by-scene animations for a given script, (3) produce a professional design brief for user approval before building with Remotion, (4) think like a motion graphic director — not just a coder — when creating videos. This skill governs the full pipeline:- SRT/script input → script analysis MD → visual ideation → design doc output → user approval → Remotion build. Always use this skill before writing any Remotion video code for a user-provided script.
+description: "Creative direction and design intelligence for Remotion motion graphic videos. Use when an agent needs to (1) convert a script or SRT into a shot-by-shot visual design document, (2) ideate motion graphics with editorial intent for each scene, (3) produce a design brief for user approval before writing Remotion code. Always use before generating any Remotion video code from a script."
 ---
 
 # Motion Graphic Director
